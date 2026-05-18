@@ -1,0 +1,96 @@
+.book-demo-page {
+  min-height: 100vh;
+  background: #f7f7f7;
+  padding: 60px 70px;
+}
+
+.book-demo-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+/* LEFT */
+.book-demo-left h1 {
+  font-size: 48px;
+  color: #1f4ea8;
+  margin-bottom: 16px;
+  font-weight: 800;
+}
+
+.book-demo-left p {
+  color: #4b5563;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.book-demo-left ul {
+  list-style: none;
+  padding: 0;
+}
+
+.book-demo-left li {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #1f4ea8;
+  font-weight: 600;
+}
+
+/* FORM */
+.book-demo-form {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.book-demo-form h2 {
+  margin-bottom: 20px;
+  color: #1f4ea8;
+}
+
+.book-demo-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.book-demo-form input,
+.book-demo-form textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #dbe4f3;
+  font-size: 14px;
+}
+
+.book-demo-form textarea {
+  min-height: 90px;
+}
+
+.book-demo-form button {
+  margin-top: 10px;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #1f4ea8;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .book-demo-container {
+    grid-template-columns: 1fr;
+  }
+
+  .book-demo-page {
+    padding: 30px 20px;
+  }
+
+  .book-demo-left h1 {
+    font-size: 36px;
+  }
+}
